@@ -385,12 +385,11 @@
         {
           "name": "复仇者/舞娘",
           "pipeline_override": {
-            "战斗_首次攻击": {
-              "next": [
+            "战斗场景": {
+              "on_error": [
+                "夺魄_祝福",
                 "[Anchor]QuickCharmSettings",
-                "[Anchor]Armring",
-                "自动战斗",
-                "夺魄_祝福"
+                "战斗_首次攻击"
               ]
             }
           }
