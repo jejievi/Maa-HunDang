@@ -11,9 +11,9 @@
 
 ## 快速开始
 
-1、在[release页面](https://github.com/liao-2004/MAA-hunDang/releases/latest)下载最新版本
+1、在[release页面](https://github.com/jejievi/Maa-HunDang/releases/latest)下载最新版本
 
-2、阅读[使用前必读.md](https://github.com/liao-2004/MAA-hunDang/blob/main/docs/guide/使用前必读.md)
+2、阅读[使用前必读.md](https://github.com/jejievi/Maa-HunDang/blob/main/docs/guide/使用前必读.md)
 
 ## 功能
 

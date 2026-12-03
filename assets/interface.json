@@ -11,7 +11,7 @@
         "resource/announcement/5.用户协议.md",
         "resource/announcement/6.加入我们.md"
     ],
-    "github": "https://github.com/liao-2004/MAA-hunDang",
+    "github": "https://github.com/jejievi/Maa-HunDang",
     "description": "本软件开源免费,受AGPL v3协议保护。",
     "controller": [
         {
@@ -53,6 +53,5 @@
     ],
     "group": [],
     "task": [],
-    "option": {
-    }
+    "option": {}
 }
