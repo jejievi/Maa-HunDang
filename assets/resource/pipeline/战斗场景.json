@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796293507864,
+            "lastSyncTime": 1796300870691,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 2124,
-                "y": 497,
-                "zoom": 0.59
+                "x": 278,
+                "y": -513,
+                "zoom": 0.45
             },
             "filename": "战斗场景",
             "version": "v2.1.0"
@@ -299,7 +299,7 @@
     },
     "延迟箱": {
         "timeout": 15000,
-        "focus": "战斗超时，进入缓存期...",
+        "focus": "",
         "next": [
             "复活",
             "奖励场景",
