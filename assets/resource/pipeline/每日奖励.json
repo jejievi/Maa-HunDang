@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795787981223,
+            "lastSyncTime": 1796293509183,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\每日奖励.json",
             "savedViewport": {
-                "x": -2542,
-                "y": -356,
-                "zoom": 0.73
+                "x": -75,
+                "y": -771,
+                "zoom": 0.59
             },
             "filename": "每日奖励",
             "version": "v2.1.0"
@@ -715,14 +715,15 @@
         "action": {
             "type": "Click"
         },
+        "focus": "升格之旅领取任务 结束",
         "next": [
             "升格之旅_退出",
             "前往大厅4"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2418,
-                "y": 1658
+                "x": 2411,
+                "y": 1538
             }
         }
     },
@@ -978,12 +979,13 @@
                 ]
             }
         },
+        "focus": "商店异界赠礼领取 结束",
         "next": [
             "前往大厅3"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2791,
+                "x": 2781,
                 "y": 632
             }
         }
@@ -1036,15 +1038,15 @@
             "type": "Click"
         },
         "timeout": 6000,
-        "focus": "更改结束",
+        "focus": "更改任务 结束",
         "next": [
             "离开任务",
             "前往大厅1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2390,
-                "y": -111
+                "x": 2431,
+                "y": -52
             }
         }
     },
@@ -1068,14 +1070,14 @@
         },
         "post_delay": 2000,
         "timeout": 6000,
-        "focus": "更改结束",
+        "focus": "领取任务奖励 结束",
         "next": [
             "前往大厅2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 2307,
-                "y": 262
+                "x": 2300,
+                "y": 265
             }
         }
     },
@@ -1134,6 +1136,7 @@
         "action": {
             "type": "Click"
         },
+        "focus": "邮件领取 结束",
         "next": [
             "每日奖励事件结束"
         ],
@@ -1199,8 +1202,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1872,
-                "y": 1701
+                "x": 1870,
+                "y": 1657
             }
         }
     },
@@ -1305,8 +1308,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 1633,
-                "y": 1726
+                "x": 1550,
+                "y": 1736
             }
         }
     }

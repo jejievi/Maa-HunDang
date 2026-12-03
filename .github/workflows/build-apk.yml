@@ -268,7 +268,9 @@ jobs:
 
           手机版: [Android ARM64 (.apk)](https://gh-proxy.com/${BASE}/${APK_NAME})
 
-          PC版: [Windows x86_64 (.zip)](https://gh-proxy.com/${BASE}/${ZIP_NAME})
+          PC版(模拟器): [Windows x86_64 (.zip)](https://gh-proxy.com/${BASE}/${ZIP_NAME})
+          
+          PC端需要适配的太多、目前仅支持手游及模拟器
 
           ### 注: 
 

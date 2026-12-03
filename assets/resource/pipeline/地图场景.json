@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796000562073,
-            "isModifiedExternally": false,
+            "lastSyncTime": 1796046750992,
+            "isModifiedExternally": true,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\地图场景.json",
             "savedViewport": {
-                "x": 1295,
-                "y": 164,
+                "x": 1248,
+                "y": 142,
                 "zoom": 0.59
             },
             "filename": "地图场景",
@@ -50,8 +50,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -622,
-                "y": 737
+                "x": -663,
+                "y": 769
             }
         }
     },
@@ -290,8 +290,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -1001,
-                "y": 294
+                "x": -1042,
+                "y": 302
             }
         }
     },
@@ -356,6 +356,9 @@
         "next": [
             "地图场景",
             "统合"
+        ],
+        "on_error": [
+            "地图_退出"
         ],
         "$__mpe_code": {
             "position": {

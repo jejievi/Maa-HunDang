@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796054211141,
+            "lastSyncTime": 1796293507864,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 1701,
-                "y": 388,
-                "zoom": 0.45
+                "x": 2124,
+                "y": 497,
+                "zoom": 0.59
             },
             "filename": "战斗场景",
             "version": "v2.1.0"
@@ -568,7 +568,8 @@
         },
         "timeout": 1200,
         "next": [
-            "粪怪"
+            "粪怪",
+            "黄金野兽Boss"
         ],
         "on_error": [
             "[Anchor]QuickCharmSettings",
@@ -669,21 +670,19 @@
                     "遣学士",
                     "行医",
                     "贪婪",
-                    "夜巡人",
-                    "黄金野兽"
+                    "夜巡人"
                 ]
             }
         },
         "focus": "",
         "next": [
-            "黄金野兽Boss",
             "开启选择项",
             "战斗-设置"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2683,
-                "y": -273
+                "x": -2776,
+                "y": -214
             }
         }
     },
@@ -1069,13 +1068,14 @@
             "QuickCharmSettings": "设置_快速符饰"
         },
         "post_delay": 0,
+        "focus": "特殊敌人、不使用符饰",
         "next": [
             "战斗_首次攻击"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2476,
-                "y": -555
+                "x": -2591,
+                "y": -543
             }
         }
     }
