@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796046750992,
-            "isModifiedExternally": true,
+            "lastSyncTime": 1796294986855,
+            "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\地图场景.json",
             "savedViewport": {
-                "x": 1248,
-                "y": 142,
-                "zoom": 0.59
+                "x": 1107,
+                "y": 262,
+                "zoom": 0.45
             },
             "filename": "地图场景",
             "version": "v2.1.0"
@@ -27,8 +27,8 @@
     "$__mpe_external_继续_地图场景": {
         "$__mpe_code": {
             "position": {
-                "x": -104,
-                "y": 789
+                "x": -100,
+                "y": 791
             }
         }
     },
@@ -290,8 +290,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -1042,
-                "y": 302
+                "x": -1103,
+                "y": 295
             }
         }
     },
@@ -358,12 +358,55 @@
             "统合"
         ],
         "on_error": [
-            "地图_退出"
+            "识别关卡_深入"
         ],
         "$__mpe_code": {
             "position": {
                 "x": -948,
                 "y": -172
+            }
+        }
+    },
+    "识别关卡_深入": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    83,
+                    1216,
+                    587
+                ],
+                "expected": [
+                    "处前"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    35,
+                    -49,
+                    -78,
+                    -8
+                ]
+            }
+        },
+        "repeat": 2,
+        "post_delay": 800,
+        "focus": "深入节点",
+        "on_error": [
+            "地图_退出"
+        ],
+        "next": [
+            "地图场景副",
+            "统合"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -918,
+                "y": -566
             }
         }
     }
