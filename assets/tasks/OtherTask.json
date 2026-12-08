@@ -20,6 +20,20 @@
       "resource": [
         "官服"
       ]
+    },
+    {
+      "name": "清除日志",
+      "entry": "==清除日志==",
+      "group": [
+        "其他工具"
+      ],
+      "description": "清空 debug 目录下的运行日志与错误截图，释放磁盘空间(仅PC端)",
+      "controller": [
+        "PC端"
+      ],
+      "resource": [
+        "官服"
+      ]
     }
   ],
   "option": {},

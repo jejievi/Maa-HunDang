@@ -1,0 +1,19 @@
+{
+    "==清除日志==": {
+        "action": {
+            "type": "Command",
+            "param": {
+                "exec": "powershell.exe",
+                "args": [
+                    "-NoProfile",
+                    "-ExecutionPolicy",
+                    "Bypass",
+                    "-WindowStyle",
+                    "Hidden",
+                    "-File",
+                    "{RESOURCE_DIR}\\script\\clear_debug.ps1"
+                ]
+            }
+        }
+    }
+}
