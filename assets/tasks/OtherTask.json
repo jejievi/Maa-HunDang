@@ -27,7 +27,7 @@
       "group": [
         "其他工具"
       ],
-      "description": "清空 debug 目录下的运行日志与错误截图，释放磁盘空间(仅PC端)",
+      "description": "清理 debug、logs 目录下的运行日志与错误截图，释放磁盘空间(仅PC端，当次占用的日志保留)",
       "controller": [
         "PC端"
       ],
