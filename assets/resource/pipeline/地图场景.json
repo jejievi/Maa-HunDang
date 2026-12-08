@@ -3,60 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796296351135,
+            "lastSyncTime": 1796308385767,
             "isModifiedExternally": true,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\地图场景.json",
             "savedViewport": {
-                "x": 1067,
-                "y": 311,
-                "zoom": 0.45
+                "x": 1071,
+                "y": 441,
+                "zoom": 0.47
             },
             "filename": "地图场景",
             "version": "v2.1.0"
-        }
-    },
-    "识别关卡_战斗": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    8,
-                    83,
-                    1216,
-                    587
-                ],
-                "expected": [
-                    "遇一场战"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    40,
-                    -35,
-                    -75,
-                    -11
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 800,
-        "focus": "战斗节点",
-        "next": [
-            "地图场景副",
-            "统合"
-        ],
-        "on_error": [
-            "地图_退出"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -917,
-                "y": -620
-            }
         }
     },
     "$__mpe_external_统合_地图场景": {
@@ -338,6 +295,49 @@
             }
         }
     },
+    "识别关卡_战斗": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    83,
+                    1216,
+                    587
+                ],
+                "expected": [
+                    "遇一场战"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    40,
+                    -35,
+                    -75,
+                    -11
+                ]
+            }
+        },
+        "repeat": 2,
+        "post_delay": 800,
+        "focus": "战斗节点",
+        "next": [
+            "地图场景副",
+            "统合"
+        ],
+        "on_error": [
+            "地图_退出"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -917,
+                "y": -620
+            }
+        }
+    },
     "识别关卡_深入": {
         "recognition": {
             "type": "OCR",
@@ -446,12 +446,56 @@
         "on_error": [
             "识别关卡_深入",
             "识别关卡_战斗",
-            "地图_退出"
+            "地图_退出",
+            "识别关卡_商店"
         ],
         "$__mpe_code": {
             "position": {
                 "x": -1059,
                 "y": -199
+            }
+        }
+    },
+    "识别关卡_商店": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    83,
+                    1216,
+                    587
+                ],
+                "expected": [
+                    "倍数目的可购买"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    63,
+                    -44,
+                    -151,
+                    -8
+                ]
+            }
+        },
+        "repeat": 2,
+        "post_delay": 800,
+        "focus": "商店节点",
+        "next": [
+            "地图场景副",
+            "统合"
+        ],
+        "on_error": [
+            "地图_退出"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -922,
+                "y": -625
             }
         }
     }

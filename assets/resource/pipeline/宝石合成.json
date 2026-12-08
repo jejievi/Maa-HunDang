@@ -66,7 +66,6 @@
         "action": {
             "type": "StopTask"
         },
-        "focus": "",
         "$__mpe_code": {
             "position": {
                 "x": 4727,
@@ -159,7 +158,6 @@
         }
     },
     "宝石合成": {
-        "focus": "",
         "next": [
             "宝石合成_前往主仪式间"
         ],

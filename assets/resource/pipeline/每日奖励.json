@@ -252,7 +252,6 @@
         "action": {
             "type": "Click"
         },
-        "focus": "",
         "next": [
             "前往大厅1"
         ],
