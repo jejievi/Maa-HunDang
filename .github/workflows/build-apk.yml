@@ -256,6 +256,8 @@ jobs:
 
           1、战斗中古老铁镯节点卡住奖励领取节点
 
+          2、游艺节点识别失败重试
+
           如果没有特殊需求，请使用以下链接下载：
 
           手机版: [Android ARM64 (.apk)](https://gh-proxy.com/${BASE}/${APK_NAME})
