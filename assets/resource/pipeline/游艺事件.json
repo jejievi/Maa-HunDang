@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795623969354,
+            "lastSyncTime": 1796719208413,
             "isModifiedExternally": false,
             "isDeleted": false,
-            "filePath": "C:\\Users\\18111\\Desktop\\maah\\MAA-hunDang\\assets\\resource\\pipeline\\游艺事件.json",
+            "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\游艺事件.json",
             "savedViewport": {
-                "x": 536,
-                "y": 185,
-                "zoom": 0.68
+                "x": 561,
+                "y": 285,
+                "zoom": 0.39
             },
             "filename": "游艺事件",
             "version": "v2.1.0"
@@ -632,11 +632,15 @@
                 ]
             }
         },
+        "timeout": 5000,
         "next": [
             "最佳轮换",
             "大转盘",
             "移形换位",
             "幸运之锚"
+        ],
+        "on_error": [
+            "游艺事件"
         ],
         "$__mpe_code": {
             "position": {
