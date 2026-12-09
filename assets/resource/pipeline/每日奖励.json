@@ -3,7 +3,7 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796804226156,
+            "lastSyncTime": 1796804464197,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\每日奖励.json",
@@ -538,38 +538,6 @@
             }
         }
     },
-    "升格之旅_任务_本周任务": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    228,
-                    284,
-                    119,
-                    65
-                ],
-                "expected": [
-                    "本周任务"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "timeout": 1500,
-        "next": [
-            "升格之旅_全部领取"
-        ],
-        "on_error": [
-            "升格之旅_任务_升格任务"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1777,
-                "y": 1154
-            }
-        }
-    },
     "升格之旅_任务_升格任务": {
         "recognition": {
             "type": "OCR",
@@ -600,6 +568,38 @@
             "position": {
                 "x": 2203,
                 "y": 1117
+            }
+        }
+    },
+    "升格之旅_任务_本周任务": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    228,
+                    284,
+                    119,
+                    65
+                ],
+                "expected": [
+                    "本周任务"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 1500,
+        "next": [
+            "升格之旅_全部领取"
+        ],
+        "on_error": [
+            "升格之旅_任务_升格任务"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1777,
+                "y": 1154
             }
         }
     },
