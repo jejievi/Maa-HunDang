@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796802370989,
-            "isModifiedExternally": true,
+            "lastSyncTime": 1796812192371,
+            "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 37,
-                "y": -320,
-                "zoom": 0.78
+                "x": 1489,
+                "y": 386,
+                "zoom": 0.45
             },
             "filename": "战斗场景",
             "version": "v2.1.0"
@@ -328,7 +328,7 @@
                 ],
                 "expected": [
                     "贪婪",
-                    "夜巡人"
+                    "夜巡"
                 ]
             }
         },
