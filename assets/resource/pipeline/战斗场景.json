@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796812192371,
+            "lastSyncTime": 1796829442286,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 1489,
-                "y": 386,
-                "zoom": 0.45
+                "x": 2501,
+                "y": 552,
+                "zoom": 0.78
             },
             "filename": "战斗场景",
             "version": "v2.1.0"
@@ -335,14 +335,14 @@
         "anchor": {
             "BattleChoose": "选择一项"
         },
-        "focus": "开启选择节点",
+        "focus": "特殊怪物、开启选择节点",
         "next": [
             "战斗_首次攻击"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2217,
-                "y": -229
+                "x": -2250,
+                "y": -226
             }
         }
     },
@@ -373,8 +373,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2252,
-                "y": -542
+                "x": -2249,
+                "y": -528
             }
         }
     },
@@ -669,18 +669,21 @@
                     "遣学士",
                     "行医",
                     "贪婪",
-                    "夜巡"
+                    "夜巡",
+                    "尖刺",
+                    "百夫长"
                 ]
             }
         },
-        "next": [
+        "timeout": 500,
+        "on_error": [
             "开启选择项",
             "战斗-设置"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2571,
-                "y": -199
+                "x": -2559,
+                "y": -227
             }
         }
     },
@@ -1075,8 +1078,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2591,
-                "y": -543
+                "x": -2563,
+                "y": -551
             }
         }
     }

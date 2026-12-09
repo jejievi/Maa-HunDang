@@ -148,7 +148,7 @@
           "name": "三级宝石",
           "pipeline_override": {
             "滑到最底": {
-              "ahchor": {
+              "anchor": {
                 "gemClass1": "三级红1",
                 "gemClass2": "三级白1",
                 "gemClass3": "三级黄1",
@@ -197,7 +197,7 @@
           "name": "四级宝石",
           "pipeline_override": {
             "滑到最底": {
-              "ahchor": {
+              "anchor": {
                 "gemClass1": "四级红1",
                 "gemClass2": "四级红2",
                 "gemClass3": "四级白1",
@@ -306,7 +306,7 @@
           "name": "五级黄色宝石",
           "pipeline_override": {
             "滑到最底": {
-              "ahchor": {
+              "anchor": {
                 "gemClass1": "五级黄1",
                 "gemClass2": "五级黄2",
                 "gemClass3": "五级黄3",
@@ -355,7 +355,7 @@
           "name": "五级白色宝石",
           "pipeline_override": {
             "滑到最底": {
-              "ahchor": {
+              "anchor": {
                 "gemClass1": "五级白1",
                 "gemClass2": "五级白2",
                 "gemClass3": "五级白3",
@@ -414,7 +414,7 @@
           "name": "五级红色宝石",
           "pipeline_override": {
             "滑到最底": {
-              "ahchor": {
+              "anchor": {
                 "gemClass1": "五级红1",
                 "gemClass2": "五级红2"
               },
