@@ -22,7 +22,7 @@
         {
             "name": "PC端",
             "type": "Win32",
-            "description": "一定要用管理员身份运行!!!不然连不上窗口",
+            "description": "一定要用管理员身份运行!!!不然连不上窗口(无法使用)",
             "win32": {
                 "class_regex": "UnityWndClass",
                 "window_regex": "魂坠深境",
