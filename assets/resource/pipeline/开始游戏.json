@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1795701328031,
+            "lastSyncTime": 1796812704208,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\开始游戏.json",
             "savedViewport": {
-                "x": 315,
-                "y": 366,
-                "zoom": 0.4
+                "x": 805,
+                "y": 442,
+                "zoom": 0.39
             },
             "filename": "开始游戏",
             "version": "v2.1.0"
@@ -54,7 +54,7 @@
             "QuickCharmSettings": "设置_快速符饰"
         },
         "timeout": 60000,
-        "focus": "古老铁镯要放置一号位、否则当没携带处理",
+        "focus": "古老铁镯要放置一号位、否则当没携带处理；若是手机版且首次使用该软件、该任务无法运行、打开游戏内设置、把异性屏适配UI拉到最低",
         "next": [
             "前往主仪式间",
             "地图场景",

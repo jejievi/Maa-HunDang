@@ -258,6 +258,8 @@ jobs:
 
           2、更改每日奖励中升格之旅识别失败
 
+          3、更改手机UI屏适配说明
+
           如果没有特殊需求，请使用以下链接下载：
 
           手机版: [Android ARM64 (.apk)](https://gh-proxy.com/${BASE}/${APK_NAME})
