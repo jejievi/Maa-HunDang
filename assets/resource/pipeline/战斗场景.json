@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796866062803,
-            "isModifiedExternally": true,
+            "lastSyncTime": 1796866653866,
+            "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 2732,
-                "y": 457,
-                "zoom": 0.78
+                "x": 835,
+                "y": 234,
+                "zoom": 0.68
             },
             "filename": "战斗场景",
             "version": "v2.1.0"
@@ -115,10 +115,10 @@
             "type": "TemplateMatch",
             "param": {
                 "roi": [
-                    739,
-                    581,
-                    82,
-                    44
+                    740,
+                    580,
+                    89,
+                    59
                 ],
                 "template": [
                     "战斗场景/挣扎.png"
@@ -341,8 +341,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2555,
-                "y": -144
+                "x": -2571,
+                "y": -212
             }
         }
     },
@@ -577,8 +577,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2965,
-                "y": 633
+                "x": -2959,
+                "y": 630
             }
         }
     },
@@ -680,8 +680,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2554,
-                "y": -291
+                "x": -2551,
+                "y": -204
             }
         }
     },
