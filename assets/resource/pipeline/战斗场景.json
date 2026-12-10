@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796829442286,
-            "isModifiedExternally": false,
+            "lastSyncTime": 1796866062803,
+            "isModifiedExternally": true,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 2501,
-                "y": 552,
+                "x": 2732,
+                "y": 457,
                 "zoom": 0.78
             },
             "filename": "战斗场景",
@@ -341,8 +341,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2250,
-                "y": -226
+                "x": -2555,
+                "y": -144
             }
         }
     },
@@ -568,7 +568,8 @@
         "timeout": 1200,
         "next": [
             "粪怪",
-            "黄金野兽Boss"
+            "黄金野兽Boss",
+            "开启选择项"
         ],
         "on_error": [
             "[Anchor]QuickCharmSettings",
@@ -612,8 +613,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2549,
-                "y": 48
+                "x": -2546,
+                "y": 148
             }
         }
     },
@@ -668,22 +669,19 @@
                     "极星水母",
                     "遣学士",
                     "行医",
-                    "贪婪",
-                    "夜巡",
                     "尖刺",
                     "百夫长"
                 ]
             }
         },
         "timeout": 500,
-        "on_error": [
-            "开启选择项",
+        "next": [
             "战斗-设置"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2559,
-                "y": -227
+                "x": -2554,
+                "y": -291
             }
         }
     },
