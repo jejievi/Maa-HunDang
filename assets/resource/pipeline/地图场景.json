@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796308385767,
-            "isModifiedExternally": true,
+            "lastSyncTime": 1796308547340,
+            "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\地图场景.json",
             "savedViewport": {
-                "x": 1071,
-                "y": 441,
-                "zoom": 0.47
+                "x": 1567,
+                "y": 143,
+                "zoom": 0.56
             },
             "filename": "地图场景",
             "version": "v2.1.0"
@@ -51,7 +51,7 @@
         "$__mpe_code": {
             "position": {
                 "x": -663,
-                "y": 769
+                "y": 777
             }
         }
     },
@@ -82,7 +82,7 @@
                 ]
             }
         },
-        "post_delay": 300,
+        "post_delay": 200,
         "timeout": 3000,
         "rate_limit": 0,
         "next": [
@@ -94,8 +94,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2000,
-                "y": 247
+                "x": -1943,
+                "y": 215
             }
         }
     },
@@ -190,8 +190,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2039,
-                "y": -201
+                "x": -1944,
+                "y": 215
             }
         }
     },
@@ -218,8 +218,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -389,
-                "y": 750
+                "x": -381,
+                "y": 781
             }
         }
     },
@@ -295,6 +295,49 @@
             }
         }
     },
+    "识别关卡_商店": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    8,
+                    83,
+                    1216,
+                    587
+                ],
+                "expected": [
+                    "倍数目的可购买"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    63,
+                    -44,
+                    -151,
+                    -8
+                ]
+            }
+        },
+        "repeat": 2,
+        "post_delay": 800,
+        "focus": "商店节点",
+        "next": [
+            "地图场景副",
+            "统合"
+        ],
+        "on_error": [
+            "地图_退出"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -1036,
+                "y": -648
+            }
+        }
+    },
     "识别关卡_战斗": {
         "recognition": {
             "type": "OCR",
@@ -333,8 +376,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -917,
-                "y": -620
+                "x": -1036,
+                "y": -651
             }
         }
     },
@@ -376,8 +419,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -918,
-                "y": -624
+                "x": -1037,
+                "y": -651
             }
         }
     },
@@ -451,51 +494,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -1059,
-                "y": -199
-            }
-        }
-    },
-    "识别关卡_商店": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    8,
-                    83,
-                    1216,
-                    587
-                ],
-                "expected": [
-                    "倍数目的可购买"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    63,
-                    -44,
-                    -151,
-                    -8
-                ]
-            }
-        },
-        "repeat": 2,
-        "post_delay": 800,
-        "focus": "商店节点",
-        "next": [
-            "地图场景副",
-            "统合"
-        ],
-        "on_error": [
-            "地图_退出"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": -922,
-                "y": -625
+                "x": -1108,
+                "y": 277
             }
         }
     }
