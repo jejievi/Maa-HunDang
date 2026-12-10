@@ -79,7 +79,7 @@ jobs:
             # android
             ]
         arch: [
-          # aarch64, 
+          aarch64, 
           x86_64
           ]
       fail-fast: false
