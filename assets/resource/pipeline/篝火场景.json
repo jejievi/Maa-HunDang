@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796984215250,
+            "lastSyncTime": 1796985934481,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\篝火场景.json",
             "savedViewport": {
-                "x": -100,
-                "y": 425,
+                "x": -887,
+                "y": 170,
                 "zoom": 0.59
             },
             "filename": "篝火场景",
@@ -257,7 +257,8 @@
         },
         "timeout": 1500,
         "next": [
-            "离开地点_直接"
+            "离开地点_直接",
+            "激活1"
         ],
         "$__mpe_code": {
             "position": {
