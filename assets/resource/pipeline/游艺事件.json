@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796719208413,
+            "lastSyncTime": 1796989651673,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\游艺事件.json",
             "savedViewport": {
-                "x": 561,
-                "y": 285,
-                "zoom": 0.39
+                "x": 522,
+                "y": 231,
+                "zoom": 0.52
             },
             "filename": "游艺事件",
             "version": "v2.1.0"
@@ -35,8 +35,8 @@
     "$__mpe_external_选择卡片_游艺事件": {
         "$__mpe_code": {
             "position": {
-                "x": 627,
-                "y": 813
+                "x": 691,
+                "y": 832
             }
         }
     },
@@ -571,8 +571,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 469,
-                "y": 282
+                "x": 548,
+                "y": 280
             }
         }
     },
@@ -699,12 +699,13 @@
             }
         },
         "next": [
-            "移形换位-开始"
+            "移形换位-开始",
+            "游艺-接受并离开"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 169,
-                "y": -259
+                "x": 183,
+                "y": -271
             }
         }
     },
@@ -726,10 +727,13 @@
             "游艺-接受并离开",
             "游艺-点击空白关闭"
         ],
+        "on_error": [
+            "移形换位-决定了"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 413,
-                "y": -264
+                "x": 556,
+                "y": -295
             }
         }
     }

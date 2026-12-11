@@ -3,13 +3,13 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796866653866,
+            "lastSyncTime": 1796989636180,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\战斗场景.json",
             "savedViewport": {
-                "x": 835,
-                "y": 234,
+                "x": 504,
+                "y": 469,
                 "zoom": 0.68
             },
             "filename": "战斗场景",
@@ -369,7 +369,8 @@
         },
         "focus": "遇到粪怪了，退出游戏",
         "next": [
-            "战斗-设置2"
+            "战斗-设置2",
+            "战斗-设置"
         ],
         "$__mpe_code": {
             "position": {
@@ -379,6 +380,20 @@
         }
     },
     "战斗-设置2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1182,
+                    24,
+                    65,
+                    56
+                ],
+                "template": [
+                    "战斗场景/战斗_设置2.png"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
@@ -391,7 +406,8 @@
             }
         },
         "next": [
-            "[Anchor]SettingsNext"
+            "[Anchor]SettingsNext",
+            "战斗-设置2"
         ],
         "$__mpe_code": {
             "position": {
@@ -401,24 +417,39 @@
         }
     },
     "战斗-设置3": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    731,
+                    221,
+                    163,
+                    48
+                ],
+                "expected": [
+                    "放弃此轮游戏"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
                 "target": [
-                    772,
-                    232,
-                    48,
-                    27
+                    806,
+                    245,
+                    16,
+                    6
                 ]
             }
         },
         "next": [
-            "继续"
+            "继续",
+            "战斗-设置3"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 711,
-                "y": -138
+                "x": 714,
+                "y": 8
             }
         }
     },
@@ -680,8 +711,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2551,
-                "y": -204
+                "x": -2567,
+                "y": -55
             }
         }
     },
@@ -829,6 +860,20 @@
         }
     },
     "设置_快速符饰退出": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1145,
+                    35,
+                    59,
+                    59
+                ],
+                "template": [
+                    "战斗场景/设置_快速符饰退出.png"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
@@ -841,7 +886,8 @@
             }
         },
         "next": [
-            "设置_快速符饰退出2"
+            "设置_快速符饰退出2",
+            "设置_快速符饰退出"
         ],
         "$__mpe_code": {
             "position": {
@@ -851,6 +897,20 @@
         }
     },
     "设置_快速符饰退出2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    60,
+                    15,
+                    94,
+                    90
+                ],
+                "template": [
+                    "战斗场景/设置_快速符饰退出2.png"
+                ]
+            }
+        },
         "action": {
             "type": "Click",
             "param": {
@@ -864,12 +924,13 @@
         },
         "next": [
             "铁臂_副本1",
-            "战斗_首次攻击"
+            "战斗_首次攻击",
+            "设置_快速符饰退出2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": -2041,
-                "y": 66
+                "x": -2031,
+                "y": 79
             }
         }
     },

@@ -21,10 +21,6 @@ display:
       width: 1280
       height: 720
       dpi: 240
-    - label: 720P-20:9      # 新增，保持短边 720，UI 大小不变
-      width: 1600
-      height: 720
-      dpi: 240
     - label: 1080P
       width: 1920
       height: 1080
