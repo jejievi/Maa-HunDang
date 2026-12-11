@@ -3,8 +3,8 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796980176550,
-            "isModifiedExternally": true,
+            "lastSyncTime": 1796980214688,
+            "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\退出游戏.json",
             "savedViewport": {
@@ -27,17 +27,6 @@
             "position": {
                 "x": 421,
                 "y": 446
-            }
-        }
-    },
-    "PC端区域检测_完成": {
-        "action": {
-            "type": "StopTask"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 2403,
-                "y": 472
             }
         }
     }

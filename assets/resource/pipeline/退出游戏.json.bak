@@ -1,0 +1,44 @@
+{
+    "$__mpe_config_退出游戏": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796980176550,
+            "isModifiedExternally": true,
+            "isDeleted": false,
+            "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\退出游戏.json",
+            "savedViewport": {
+                "x": 192,
+                "y": 269,
+                "zoom": 0.37
+            },
+            "filename": "退出游戏",
+            "version": "v2.1.0"
+        }
+    },
+    "==退出游戏==": {
+        "action": {
+            "type": "StopApp",
+            "param": {
+                "package": "com.chillyroom.containerofsoul.yw"
+            }
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 421,
+                "y": 446
+            }
+        }
+    },
+    "PC端区域检测_完成": {
+        "action": {
+            "type": "StopTask"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 2403,
+                "y": 472
+            }
+        }
+    }
+}
