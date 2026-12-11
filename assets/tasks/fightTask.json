@@ -13,7 +13,8 @@
       "resource": [
         "官服"
       ],
-      "default_check": true
+      "default_check": true,
+      "label": "启动应用"
     },
     {
       "name": "开始游戏",
@@ -35,7 +36,8 @@
       "group": [
         "百战方案"
       ],
-      "default_check": true
+      "default_check": true,
+      "label": "开始战斗"
     },
     {
       "name": "退出游戏",
@@ -45,9 +47,9 @@
       ],
       "option": [],
       "controller": [
-        "安卓端",
-        "PC端"
-      ]
+        "安卓端"
+      ],
+      "label": "退出应用"
     }
   ],
   "option": {

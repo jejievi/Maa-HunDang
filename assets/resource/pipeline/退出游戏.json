@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796812829782,
-            "isModifiedExternally": false,
+            "lastSyncTime": 1796980176550,
+            "isModifiedExternally": true,
             "isDeleted": false,
             "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\退出游戏.json",
             "savedViewport": {
-                "x": 101,
-                "y": 339,
-                "zoom": 0.43
+                "x": 192,
+                "y": 269,
+                "zoom": 0.37
             },
             "filename": "退出游戏",
             "version": "v2.1.0"
@@ -25,89 +25,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 1599,
-                "y": -8
-            }
-        }
-    },
-    "PC端区域检测": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1154,
-                    246,
-                    75,
-                    22
-                ],
-                "expected": [
-                    "观星室"
-                ]
-            }
-        },
-        "timeout": -1,
-        "focus": "观星室",
-        "next": [
-            "PC端区域检测2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1612,
-                "y": 450
-            }
-        }
-    },
-    "PC端区域检测2": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1157,
-                    363,
-                    68,
-                    24
-                ],
-                "expected": [
-                    "神像间"
-                ]
-            }
-        },
-        "timeout": -1,
-        "focus": "神像间",
-        "next": [
-            "PC端区域检测3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 1872,
-                "y": 450
-            }
-        }
-    },
-    "PC端区域检测3": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    1156,
-                    481,
-                    70,
-                    29
-                ],
-                "expected": [
-                    "档案馆"
-                ]
-            }
-        },
-        "timeout": -1,
-        "focus": "档案馆",
-        "next": [
-            "PC端区域检测_完成"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 2135,
-                "y": 459
+                "x": 421,
+                "y": 446
             }
         }
     },

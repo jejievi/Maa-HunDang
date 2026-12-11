@@ -1,0 +1,64 @@
+{
+    "$__mpe_config_PC分辨率": {
+        "$__mpe_code": {
+            "prefix": "",
+            "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1796980156389,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "C:\\Users\\18111\\Desktop\\maah\\Maa-HunDang\\assets\\resource\\pipeline\\PC分辨率.json",
+            "savedViewport": {
+                "x": 470,
+                "y": 254,
+                "zoom": 0.52
+            },
+            "filename": "PC分辨率",
+            "version": "v2.1.0"
+        }
+    },
+    "PC端设置窗口大小": {
+        "action": {
+            "type": "Command",
+            "param": {
+                "exec": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "args": [
+                    "-NoProfile",
+                    "-NonInteractive",
+                    "-ExecutionPolicy",
+                    "Bypass",
+                    "-WindowStyle",
+                    "Hidden",
+                    "-File",
+                    "{RESOURCE_DIR}/tools/set_window_size.ps1",
+                    "-Width",
+                    "1855",
+                    "-Height",
+                    "1043",
+                    "-SettleMs",
+                    "800"
+                ]
+            }
+        },
+        "timeout": 15000,
+        "next": [
+            "PC端区域检测_完成"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 0,
+                "y": 0
+            }
+        }
+    },
+    "PC端区域检测_完成": {
+        "action": {
+            "type": "StopTask"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 336,
+                "y": 26
+            }
+        }
+    }
+}

@@ -2,13 +2,19 @@
   "task": [
     {
       "name": "PC分辨率",
-      "entry": "PC端区域检测",
+      "entry": "PC端设置窗口大小",
       "controller": [
         "PC端"
       ],
       "resource": [
         "官服"
-      ]
+      ],
+      "label": "PC端分辨率调整",
+      "description": "使用PC端时、一定要先开启该任务",
+      "group": [
+        "其他工具"
+      ],
+      "default_check": true
     }
   ],
   "option": {},
